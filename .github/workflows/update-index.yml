@@ -1,0 +1,67 @@
+name: update-dsh-gui-index
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Update registry and push branch
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          git init repo
+          cd repo
+          git config user.name "赢容"
+          git config user.email "yingrong@local"
+          git config http.postBuffer 524288000
+          git remote add upstream https://github.com/dshworks/awesome-dsh-plugins.git
+          git fetch --depth 1 upstream main
+          git checkout -B feat/dsh-gui-forkgo-220 FETCH_HEAD
+          node - <<'NODE'
+          const fs = require('fs');
+          const p = 'data/plugins.json';
+          const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+          const repo = 'forkgo430/dsh-gui-forkgo';
+          if (!data.plugins.some((x) => x.repo === repo)) {
+            const entry = {
+              name: 'dsh-gui-forkgo',
+              repo,
+              description: '面向 Windows 10/11 的桌面操控引擎：10 个 MCP 工具覆盖屏幕、键鼠、窗口与进程、系统任务、网页读取、虚拟桌面与隔离会话，附桌面操作技能与单文件 Rust 内核。',
+              category: 'bundle',
+              official: false,
+              added: '2026-12-18',
+              lastVerified: '2026-12-18',
+              verifiedAgainst: '0.3.0-rc.1',
+              status: 'verified',
+              evidence: 'dsh-bundle/package.json#dsh.bundle',
+              npm: 'dsh-gui-forkgo',
+              stars: 2,
+              starsUpdated: '2026-12-18',
+              tags: ['capabilities'],
+              pushedAt: '2026-12-18'
+            };
+            let idx = data.plugins.findIndex((x) => x.name.localeCompare(entry.name) > 0);
+            if (idx < 0) idx = data.plugins.length;
+            data.plugins.splice(idx, 0, entry);
+            data.updated = '2026-12-18';
+            fs.writeFileSync(p, JSON.stringify(data, null, 2) + '\n');
+            console.log('inserted', idx);
+          } else {
+            console.log('already exists');
+          }
+          NODE
+          node scripts/validate.mjs
+          node scripts/render.mjs
+          git add -A
+          git commit -m "feat: add dsh-gui-forkgo 2.2.0"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/forkgo430/awesome-dsh-plugins.git" HEAD:refs/heads/feat/dsh-gui-forkgo-220
