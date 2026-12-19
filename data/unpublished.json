@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-19",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1454,
+  "count": 1453,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -663,18 +663,6 @@
       "npm": "@godchen520/dsh-web-search-bing",
       "why": "published by chenxy-dev/dsh-web-search-bing",
       "since": "2026-12-18"
-    },
-    {
-      "repo": "GooDAnDReaDY/dsh-fal-image-gen",
-      "npm": "@goodandready/dsh-fal-image-gen",
-      "why": "no such package",
-      "since": "2026-09-18"
-    },
-    {
-      "repo": "GooDAnDReaDY/dsh-im-hub-media",
-      "npm": "@goodandready/dsh-im-hub-media",
-      "why": "no such package",
-      "since": "2026-09-05"
     },
     {
       "repo": "GraySilver/dsh-task-modes",
@@ -7807,6 +7795,12 @@
       "npm": "dsh-token-heatmap",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "zhirai-tech/dsh-token-manager",
+      "npm": "dsh-token-manager",
+      "why": "published by zhirai-labs/dsh-token-manager",
+      "since": "2026-12-19"
     },
     {
       "repo": "spoon-man569/dsh-token-price",
