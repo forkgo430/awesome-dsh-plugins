@@ -77,7 +77,7 @@
       "tags": [
         "fun"
       ],
-      "pushedAt": "2026-08-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "a",
@@ -568,7 +568,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@mokuyoaxis/agent-guard",
-      "stars": 31,
+      "stars": 32,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -916,7 +916,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skills/agentkey/SKILL.md#frontmatter",
-      "stars": 689,
+      "stars": 690,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -1041,7 +1041,7 @@
         "interop",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agentshim",
@@ -1061,7 +1061,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "AgentSideCar",
@@ -1649,7 +1649,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "anno",
@@ -1858,7 +1858,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "archify",
@@ -1873,7 +1873,7 @@
       "status": "verified",
       "evidence": "integrations/deepseek-harness/package.json#dsh.bundle",
       "npm": "@tt-a1i/archify-dsh",
-      "stars": 112216,
+      "stars": 112284,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision"
@@ -1910,12 +1910,12 @@
       "status": "verified",
       "evidence": "packages/dsh-plugin/package.json#dsh.bundle",
       "npm": "argo-search",
-      "stars": 294,
+      "stars": 295,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "ark-cli",
@@ -2166,7 +2166,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "awesome-dsh",
@@ -2241,7 +2241,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "awesome-ios-sim",
@@ -2975,7 +2975,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "packages/dsh-acp/package.json#dependencies.@deepseek-ai/dsh-agent-spine-demo",
-      "stars": 4829,
+      "stars": 4830,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -3111,7 +3111,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "packages/dsh-plugin/package.json#dsh.bundle",
-      "stars": 3,
+      "stars": 4,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels",
@@ -3478,7 +3478,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "CazzPatent",
@@ -4698,7 +4698,7 @@
       "lastVerified": "2026-08-13",
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "unverified",
-      "stars": 27240,
+      "stars": 27242,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -4833,7 +4833,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "skills/ce-babysit-pr/SKILL.md#frontmatter",
-      "stars": 26510,
+      "stars": 26513,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -5782,7 +5782,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "deep-read-summarize",
-      "stars": 95,
+      "stars": 96,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -6327,7 +6327,7 @@
       "lastVerified": "2026-08-17",
       "verifiedAgainst": "0.1.0-rc.6",
       "status": "unverified",
-      "stars": 2209,
+      "stars": 2218,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -6663,7 +6663,7 @@
       "lastVerified": "2026-08-20",
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "unverified",
-      "stars": 777,
+      "stars": 776,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -7269,12 +7269,12 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "dsh-community-market/package.json#dsh.client",
-      "stars": 37951,
+      "stars": 37970,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "deepseek-harness-desktop-091022yy",
@@ -7718,7 +7718,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "packages/dsh-tauri-ssh/package.json#dsh.bundle",
-      "stars": 3708,
+      "stars": 3707,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -8566,7 +8566,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "plugins/dsh-browser-desktop/package.json#dsh.bundle",
-      "stars": 219,
+      "stars": 220,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -10486,7 +10486,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 4865,
+      "stars": 4882,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -10823,7 +10823,7 @@
       "lastVerified": "2026-08-20",
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "unverified",
-      "stars": 743,
+      "stars": 744,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -11337,7 +11337,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "deepseek-harness-vscode-desktop",
@@ -12532,13 +12532,13 @@
       "status": "verified",
       "evidence": "extensions/dsh/package.json#dsh.bundle",
       "npm": "dsh-deja",
-      "stars": 1948,
+      "stars": 1951,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "delivery-review-dsh-plugin",
@@ -13376,7 +13376,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "douyin-plugin-dsh-plugin",
@@ -15203,7 +15203,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-accessory-hub",
@@ -16115,7 +16115,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@nagi-ovo/dsh-ads",
-      "stars": 754,
+      "stars": 755,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -16227,7 +16227,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-advisor",
-      "stars": 42,
+      "stars": 43,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -16455,7 +16455,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-agency-agents-zh",
@@ -16809,7 +16809,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 21,
+      "stars": 22,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -18016,7 +18016,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@contexera/dsh-agent-team",
-      "stars": 142,
+      "stars": 143,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -18072,7 +18072,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@nanmicoder/dsh-agent-teams",
-      "stars": 3387,
+      "stars": 3388,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -18695,7 +18695,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-agy-link",
-      "stars": 346,
+      "stars": 347,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -19462,7 +19462,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-all-usage",
-      "stars": 16,
+      "stars": 17,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -22542,7 +22542,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@michengai/dsh-archive-manager",
-      "stars": 458,
+      "stars": 460,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace"
@@ -25645,7 +25645,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-auto-memory-13048368",
@@ -26321,7 +26321,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@log.li/dsh-automode",
-      "stars": 12,
+      "stars": 13,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -26875,7 +26875,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-backup-a9030672",
@@ -28637,7 +28637,7 @@
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "verified",
       "npm": "@deepseek-ai/dsh-base",
-      "stars": 297360,
+      "stars": 297462,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools"
@@ -30143,7 +30143,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-better-sidebar",
-      "stars": 5524,
+      "stars": 5526,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -30161,13 +30161,12 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "npm": "@dong-victor/dsh-jupyter",
       "stars": 0,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-better-sidebar-lite",
@@ -30353,7 +30352,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-better-workspace",
-      "stars": 56,
+      "stars": 57,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -33168,7 +33167,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 1248,
+      "stars": 1249,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -33724,7 +33723,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-builtin-browser",
-      "stars": 230,
+      "stars": 231,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -36410,7 +36409,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cc-haha-dream",
@@ -38333,7 +38332,7 @@
         "usage",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-chatnode-wechat",
@@ -45084,7 +45083,7 @@
         "interop",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-codex-side-outline",
@@ -45173,7 +45172,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-codex-subscription",
-      "stars": 624,
+      "stars": 626,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -47399,7 +47398,7 @@
         "safety",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-completion-notifier",
@@ -48035,7 +48034,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-computer-use-win",
-      "stars": 1234,
+      "stars": 1237,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -48356,7 +48355,7 @@
       "tags": [
         "devtools"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-config-mcp",
@@ -48573,7 +48572,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-connect-workbuddy",
-      "stars": 2735,
+      "stars": 2743,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -48833,7 +48832,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-context",
-      "stars": 5652,
+      "stars": 5659,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -50080,7 +50079,7 @@
         "memory",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-conversation-navigator-wang1228",
@@ -51179,7 +51178,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-cost-meter",
-      "stars": 860,
+      "stars": 862,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -55591,7 +55590,7 @@
       "status": "verified",
       "evidence": "maid-atelier/package.json#dsh.bundle",
       "npm": "@smalltailqwq/dsh-client-ui-skin-maid-atelier",
-      "stars": 3208,
+      "stars": 3210,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -57862,7 +57861,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 20741,
+      "stars": 20744,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -57977,12 +57976,12 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "dsh-plugin-desktop/cordis.patch.yml",
-      "stars": 37951,
+      "stars": 37970,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-desktop-app",
@@ -58340,7 +58339,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "dsh-desktop/assets/plugins/dsh-change-review/package.json#dsh.client",
-      "stars": 4120,
+      "stars": 4123,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -59463,7 +59462,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 103,
+      "stars": 106,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace",
@@ -65027,7 +65026,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-effort-slider-qqqw114",
@@ -65250,7 +65249,7 @@
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-elegent-balance-tracker",
@@ -65406,7 +65405,7 @@
         "memory",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-email",
@@ -65645,7 +65644,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "endfield-ui-plugin/package.json#dsh.bundle",
-      "stars": 99,
+      "stars": 100,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui",
@@ -69785,7 +69784,7 @@
         "capabilities",
         "knowledge"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-file-beam",
@@ -70839,7 +70838,7 @@
         "observability",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-file-trace-lhh010",
@@ -70858,7 +70857,7 @@
         "observability",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-file-upload",
@@ -72727,7 +72726,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-fork-diff",
@@ -73076,12 +73075,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-free-search",
-      "stars": 2239,
+      "stars": 2255,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-free-search-builder",
@@ -75295,7 +75294,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@changfenhuang/dsh-genui",
-      "stars": 1170,
+      "stars": 1172,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -76862,7 +76861,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-gitbash-shell",
-      "stars": 63,
+      "stars": 64,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities",
@@ -80694,7 +80693,7 @@
       "tags": [
         "observability"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-hardware-buddy",
@@ -81219,7 +81218,7 @@
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "verified",
       "npm": "@deepseek-ai/dsh-headless",
-      "stars": 297360,
+      "stars": 297462,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -82783,7 +82782,7 @@
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "verified",
       "npm": "@deepseek-ai/dsh-hooks-claude-code",
-      "stars": 297360,
+      "stars": 297462,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop"
@@ -82822,7 +82821,7 @@
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "verified",
       "npm": "@deepseek-ai/dsh-hooks-codex",
-      "stars": 297360,
+      "stars": 297462,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop"
@@ -84765,7 +84764,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@xmanrui/dsh-im",
-      "stars": 4139,
+      "stars": 4146,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels"
@@ -85301,7 +85300,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-image-gen",
-      "stars": 2166,
+      "stars": 2169,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -86601,7 +86600,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 5138,
+      "stars": 5147,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -87059,7 +87058,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-input-history-lhh010",
@@ -87078,7 +87077,7 @@
         "memory",
         "terminal"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-input-history-nightsve",
@@ -87964,7 +87963,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@zseven-w/dsh-ios",
-      "stars": 498,
+      "stars": 499,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools"
@@ -88002,7 +88001,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "rootfs/staging/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 49,
+      "stars": 51,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools"
@@ -89730,7 +89729,7 @@
       "tags": [
         "knowledge"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-kb-sieve",
@@ -89894,7 +89893,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@goodandready/dsh-key-rotation",
-      "stars": 14,
+      "stars": 15,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -90686,7 +90685,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-knowledge",
-      "stars": 127,
+      "stars": 128,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -95142,7 +95141,7 @@
       "status": "verified",
       "evidence": "cordis.patch.yml",
       "npm": "@axiaohungry/dsh-llm-workbuddy",
-      "stars": 110,
+      "stars": 111,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -99209,7 +99208,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dshmarket",
-      "stars": 15061,
+      "stars": 15088,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace"
@@ -99753,7 +99752,7 @@
       "status": "verified",
       "evidence": "package/package.json#dsh.bundle",
       "npm": "dsh-mattpocock-skills-deck",
-      "stars": 480,
+      "stars": 481,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -100516,7 +100515,7 @@
         "marketplace",
         "observability"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mcp-manager-longsir0",
@@ -101891,7 +101890,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-meme",
-      "stars": 621,
+      "stars": 622,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -102064,12 +102063,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@furongjun1999/dsh-memory",
-      "stars": 808,
+      "stars": 809,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memory-34262315",
@@ -102406,7 +102405,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1009,
+      "stars": 1010,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -102867,7 +102866,7 @@
         "memory",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memory-panel",
@@ -103209,7 +103208,7 @@
         "memory",
         "notifications"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memory-system",
@@ -103601,7 +103600,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "meow-memory",
-      "stars": 428,
+      "stars": 429,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -103739,7 +103738,7 @@
         "vision",
         "ui"
       ],
-      "pushedAt": "2026-12-08"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mermaid-preview",
@@ -105326,7 +105325,7 @@
       "tags": [
         "fun"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-minigames-lhh010",
@@ -105345,7 +105344,7 @@
         "fun",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-minimal-anchor",
@@ -105873,7 +105872,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-mnemon",
-      "stars": 1285,
+      "stars": 1288,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -106589,13 +106588,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-mobile",
-      "stars": 1125,
+      "stars": 1126,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mobile-shell",
@@ -117731,7 +117730,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 162,
+      "stars": 163,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -119541,7 +119540,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-paste-input-lhh010",
@@ -119560,7 +119559,7 @@
         "memory",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-paste-names",
@@ -121005,7 +121004,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@dely0/dsh-personal-workbench",
-      "stars": 49,
+      "stars": 50,
       "starsUpdated": "2026-12-19",
       "tags": [
         "notifications",
@@ -121098,7 +121097,7 @@
       "status": "verified",
       "evidence": "dsh-pet/package.json#dsh.bundle",
       "npm": "dsh-pet",
-      "stars": 7314,
+      "stars": 7321,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -123763,7 +123762,7 @@
       "tags": [
         "safety"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-adaptive-agent-policy",
@@ -123801,7 +123800,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-advisor-haveanot",
@@ -128617,7 +128616,7 @@
         "marketplace",
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-hub-czjgit",
@@ -128650,7 +128649,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-plugin",
-      "stars": 613,
+      "stars": 614,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace",
@@ -129059,7 +129058,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-jinji",
@@ -130765,7 +130764,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-market-nanmicod",
@@ -133797,7 +133796,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-runbook",
@@ -133886,7 +133885,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-plugin-save-token",
-      "stars": 102,
+      "stars": 103,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage"
@@ -134342,7 +134341,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-sidebar",
@@ -134982,7 +134981,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-store-maoruoyu",
@@ -135133,7 +135132,7 @@
       "tags": [
         "interop"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-suite",
@@ -137514,7 +137513,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-xquant",
@@ -142643,7 +142642,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-project-orchestrator",
@@ -142953,7 +142952,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-prompt",
-      "stars": 199,
+      "stars": 200,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools",
@@ -143329,7 +143328,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 14,
+      "stars": 15,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -144580,7 +144579,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-public-access",
@@ -145442,7 +145441,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@tencent-connect/dsh-qqbot",
-      "stars": 685,
+      "stars": 688,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels"
@@ -148518,7 +148517,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "plugins/dsh-hunter/package.json#dsh.bundle",
-      "stars": 953,
+      "stars": 954,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -149353,7 +149352,7 @@
         "capabilities",
         "channels"
       ],
-      "pushedAt": "2026-08-31"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-remote-ide",
@@ -152297,7 +152296,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-rewind-plugin",
-      "stars": 356,
+      "stars": 359,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -159530,7 +159529,7 @@
         "observability",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-integrity",
@@ -159809,13 +159808,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-session-manager",
-      "stars": 190,
+      "stars": 192,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
         "marketplace"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-manager-huajuan2",
@@ -166182,7 +166181,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@michengai/dsh-skills-manager",
-      "stars": 688,
+      "stars": 689,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -170161,7 +170160,7 @@
       "tags": [
         "observability"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-statusbar",
@@ -172825,7 +172824,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@jasonfreelab/dsh-superpowers",
-      "stars": 9,
+      "stars": 10,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -173365,7 +173364,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-synapse",
-      "stars": 1326,
+      "stars": 1331,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -175049,7 +175048,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.profile",
       "npm": "dsh-profile-tavern",
-      "stars": 2034,
+      "stars": 2038,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -179601,7 +179600,7 @@
       "tags": [
         "usage"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-token-usage-afap",
@@ -183495,7 +183494,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "cordis.patch.yml",
-      "stars": 441,
+      "stars": 439,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -184247,7 +184246,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@deepseek-harness-tui/dsh-tui",
-      "stars": 9201,
+      "stars": 9213,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -186583,7 +186582,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ui-progress-lhh010",
@@ -186602,7 +186601,7 @@
         "memory",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ui-prompt-optimizer",
@@ -187139,7 +187138,7 @@
         "fun",
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ui-whale-omdshdev",
@@ -187158,7 +187157,7 @@
         "fun",
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ui-workbench",
@@ -187532,7 +187531,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-unified-market",
@@ -187752,7 +187751,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1721,
+      "stars": 1726,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -187833,7 +187832,7 @@
         "marketplace",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-update-check",
@@ -188494,7 +188493,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 165,
+      "stars": 166,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -190584,7 +190583,7 @@
       "tags": [
         "safety"
       ],
-      "pushedAt": "2026-11-30"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-vault-feiyangd",
@@ -192913,12 +192912,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-vision-router",
-      "stars": 1327,
+      "stars": 1330,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-vision-router-inline",
@@ -193177,7 +193176,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@anionex/dsh-vision-toolkit",
-      "stars": 958,
+      "stars": 959,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision"
@@ -193570,7 +193569,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@nagi-ovo/dsh-visualize",
-      "stars": 359,
+      "stars": 360,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -195109,7 +195108,7 @@
       "tags": [
         "knowledge"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-vulnsec-bridge",
@@ -195982,7 +195981,7 @@
       "verifiedAgainst": "0.1.0-rc.5",
       "status": "verified",
       "npm": "@deepseek-ai/dsh-web-app",
-      "stars": 297360,
+      "stars": 297462,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -197908,7 +197907,7 @@
         "knowledge",
         "models"
       ],
-      "pushedAt": "2026-10-31"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-web-search-firecrawl-pionsai",
@@ -198828,7 +198827,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 3,
+      "stars": 4,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace",
@@ -199077,7 +199076,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 10858,
+      "stars": 10862,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui",
@@ -199208,7 +199207,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "market/shell/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 10858,
+      "stars": 10862,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools",
@@ -200342,7 +200341,7 @@
       "lastVerified": "2026-08-17",
       "verifiedAgainst": "0.1.0-rc.6",
       "status": "unverified",
-      "stars": 4,
+      "stars": 5,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels"
@@ -200926,7 +200925,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-whale-girl-pet",
-      "stars": 55,
+      "stars": 56,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -201026,7 +201025,7 @@
       "tags": [
         "fun"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-whale-musume-persona",
@@ -201141,7 +201140,7 @@
         "fun",
         "terminal"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-whale-pet-miku0003",
@@ -206705,7 +206704,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "app/src/main/assets/device-shell-guide/package.json#dsh.bundle",
-      "stars": 4001,
+      "stars": 4003,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -207724,7 +207723,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "skills/accessibility/SKILL.md#frontmatter",
-      "stars": 324811,
+      "stars": 324924,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -207900,7 +207899,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "enhance-provider-config",
@@ -209715,7 +209714,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "graph-memory",
-      "stars": 683,
+      "stars": 684,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -210371,7 +210370,7 @@
         "interop",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "hedgehog-core-deepseek-harness",
@@ -211917,7 +211916,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 2410,
+      "stars": 2414,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -212831,7 +212830,7 @@
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "market-watch",
@@ -213311,7 +213310,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@mengbot/mem",
-      "stars": 264,
+      "stars": 266,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -213427,7 +213426,7 @@
       "status": "verified",
       "evidence": "apps/memos-local-plugin/package.json#dsh.bundle",
       "npm": "@memtensor/memos-local-plugin",
-      "stars": 12672,
+      "stars": 12675,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -213467,7 +213466,7 @@
       "status": "verified",
       "evidence": "plugins/dsh/package.json#dsh.bundle",
       "npm": "@zilliz/memsearch-dsh",
-      "stars": 3085,
+      "stars": 3087,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -213798,7 +213797,7 @@
       "status": "verified",
       "evidence": "typescript/packages/dsh/package.json#dsh.bundle",
       "npm": "@struktoai/mirage-dsh",
-      "stars": 4060,
+      "stars": 4062,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -213817,7 +213816,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "misakanet",
-      "stars": 547,
+      "stars": 548,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -213911,7 +213910,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 795,
+      "stars": 796,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -213969,7 +213968,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@liustack/modlens",
-      "stars": 5200,
+      "stars": 5201,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision"
@@ -213988,7 +213987,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@liustack/modsearch",
-      "stars": 1117,
+      "stars": 1116,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -214125,7 +214124,7 @@
         "interop",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "mstar-harness",
@@ -214511,7 +214510,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "skills/nemoclaw-user-guide/SKILL.md#frontmatter",
-      "stars": 23233,
+      "stars": 23238,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -215405,7 +215404,7 @@
         "observability",
         "knowledge"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "oh-my-ticket",
@@ -215438,7 +215437,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "packages/dsh-plugin/package.json#dsh.bundle",
-      "stars": 919,
+      "stars": 920,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -215709,7 +215708,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-08-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "omdsh-shortcuts",
@@ -216732,7 +216731,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "skills/paperclip-board/SKILL.md#frontmatter",
-      "stars": 122986,
+      "stars": 123038,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -217130,7 +217129,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "packages/petdex-desktop-native/integrations/dsh/package.json#dsh.bundle",
-      "stars": 4437,
+      "stars": 4438,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -217570,7 +217569,7 @@
         "marketplace",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "plugin-session-delete",
@@ -217677,7 +217676,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "integrations/deepseek-harness/package.json#dsh.bundle",
-      "stars": 280,
+      "stars": 281,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -217787,7 +217786,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@liustack/pptwise",
-      "stars": 32,
+      "stars": 33,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -218968,7 +218967,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "packages/typescript/package.json#dsh.bundle",
-      "stars": 3940,
+      "stars": 3941,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -219406,7 +219405,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "dsh/package.json#dsh.bundle",
-      "stars": 242,
+      "stars": 244,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace",
@@ -219425,7 +219424,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 84708,
+      "stars": 84732,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -219507,7 +219506,7 @@
         "memory",
         "knowledge"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "sage-meta",
@@ -220244,7 +220243,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-09-28"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "session-titler",
@@ -221470,7 +221469,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1177,
+      "stars": 1178,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -222533,7 +222532,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 11094,
+      "stars": 11110,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -223157,7 +223156,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 235,
+      "stars": 236,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -223364,7 +223363,7 @@
       "verifiedAgainst": "0.1.0-rc.8",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 3671,
+      "stars": 3673,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -223803,7 +223802,7 @@
       "status": "verified",
       "evidence": "packages/dsh-weknora/package.json#dsh.bundle",
       "npm": "@wxg-prc-cpg/dsh-weknora",
-      "stars": 39693,
+      "stars": 39703,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge",
@@ -231567,7 +231566,7 @@
         "channels",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-obsidian-inbox",
@@ -231854,7 +231853,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "heart-health-dsh-suite",
@@ -241329,7 +241328,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 10578,
+      "stars": 10583,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -241367,7 +241366,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "packages/desktop-electron/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 235,
+      "stars": 236,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge",
@@ -241405,7 +241404,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 86,
+      "stars": 87,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -241871,7 +241870,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-token-usage-stats",
@@ -244508,12 +244507,12 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skills/openpets/SKILL.md#frontmatter",
-      "stars": 1461,
+      "stars": 1463,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "Avernet",
@@ -247678,7 +247677,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugins-klarkxy",
@@ -250320,7 +250319,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dependencies.@deepseek-ai/dsh-sdk-client",
-      "stars": 54553,
+      "stars": 54566,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -250340,7 +250339,7 @@
       "status": "verified",
       "evidence": "packages/dsh-plugin/cordis.patch.yml",
       "npm": "dsh-plugin-reactive-resume",
-      "stars": 46715,
+      "stars": 46720,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -250359,7 +250358,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skills/harness-creator/SKILL.md#frontmatter",
-      "stars": 27319,
+      "stars": 27329,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -250436,7 +250435,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "extensions/dsh-openbitfun/package.json#dsh.bundle",
-      "stars": 4829,
+      "stars": 4830,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -250456,7 +250455,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-whale-widget",
-      "stars": 7683,
+      "stars": 7687,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -250477,7 +250476,7 @@
       "status": "verified",
       "evidence": "packages/dsh-plugin-browserskill/package.json#dsh.bundle",
       "npm": "@wxg-prc-cpg/browser-skill-dsh-plugin",
-      "stars": 11155,
+      "stars": 11156,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -250501,7 +250500,7 @@
       "tags": [
         "devtools"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "memmy-agent",
@@ -250575,7 +250574,7 @@
       "status": "verified",
       "evidence": "plugins/dsh-ai-novel-writer/package.json#dsh.bundle",
       "npm": "@ethanyoq/dsh-ai-novel-writer",
-      "stars": 3405,
+      "stars": 3416,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -250672,7 +250671,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "app/src/main/assets/app-integration/package.json#dsh.bundle",
-      "stars": 4001,
+      "stars": 4003,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -250710,7 +250709,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skills/reverse-engineer-anything/SKILL.md#frontmatter",
-      "stars": 504216,
+      "stars": 504484,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -250729,13 +250728,13 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1613,
+      "stars": 1615,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "thoughtdag",
@@ -250750,7 +250749,7 @@
       "status": "verified",
       "evidence": "dsh/package.json#dsh.bundle",
       "npm": "dsh-thoughtdag",
-      "stars": 855,
+      "stars": 854,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -250769,7 +250768,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "workspace/package.json#devDependencies.@deepseek-ai/dsh-api-gateway",
-      "stars": 683,
+      "stars": 686,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -250808,12 +250807,12 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "scripts/profile-web.cordis.patch.yml",
-      "stars": 1218,
+      "stars": 1219,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "sivtr",
@@ -250940,7 +250939,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skills/open-record-replay/SKILL.md#frontmatter",
-      "stars": 110,
+      "stars": 111,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -251023,7 +251022,7 @@
         "memory",
         "knowledge"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-harness-tutorial",
@@ -251055,7 +251054,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 236,
+      "stars": 237,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -251209,7 +251208,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "atlas-cloud/SKILL.md#frontmatter",
-      "stars": 50,
+      "stars": 51,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -251264,7 +251263,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 36,
+      "stars": 37,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -251304,7 +251303,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@jiyr0119/dsh-workspace-explorer",
-      "stars": 56,
+      "stars": 57,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui",
@@ -252000,7 +251999,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "deepseek-harness-docker-misakali",
@@ -253153,7 +253152,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "orbit-runtime",
@@ -253590,7 +253589,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "assets/skill-litho/SKILL.md#frontmatter",
-      "stars": 3184,
+      "stars": 3185,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -253610,7 +253609,7 @@
       "status": "verified",
       "evidence": "plugins/sandbox-dsh/package.json#dependencies.@deepseek-ai/dsh-sandbox",
       "npm": "@penguinharness/sandbox-dsh",
-      "stars": 3995,
+      "stars": 4003,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -253734,7 +253733,7 @@
         "agents",
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "PPT-Design-Skill",
@@ -253748,7 +253747,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "skill/SKILL.md#frontmatter",
-      "stars": 551,
+      "stars": 552,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -253869,7 +253868,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-nexttavern",
-      "stars": 274,
+      "stars": 275,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -253963,7 +253962,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#peerDependencies.@deepseek-ai/dsh-llm",
-      "stars": 2558,
+      "stars": 2561,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -254155,7 +254154,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-opencode-go",
-      "stars": 468,
+      "stars": 469,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -254386,12 +254385,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-xdpool",
-      "stars": 740,
+      "stars": 744,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opencode-session-header",
@@ -255147,7 +255146,7 @@
         "capabilities",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-project-mcp-manager",
@@ -255471,7 +255470,7 @@
         "safety",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-desktop-launcher2",
@@ -255665,7 +255664,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "ODSH-Bridge",
@@ -255888,7 +255887,7 @@
       "verifiedAgainst": "0.1.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.client",
-      "stars": 4,
+      "stars": 3,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -255913,7 +255912,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-10-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-hold-to-talk",
@@ -256751,7 +256750,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "skills/honcho-cli/SKILL.md#frontmatter",
-      "stars": 8556,
+      "stars": 8560,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -256770,7 +256769,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "skills/card-theater/SKILL.md#frontmatter",
-      "stars": 1973,
+      "stars": 1976,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -256809,7 +256808,7 @@
       "status": "verified",
       "evidence": "plugins/dsh-x-memory/package.json#dsh.bundle",
       "npm": "dsh-x-memory",
-      "stars": 814,
+      "stars": 817,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -256829,7 +256828,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@yunmiao/studymate",
-      "stars": 1685,
+      "stars": 1686,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop"
@@ -256848,7 +256847,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "billion-context",
-      "stars": 9550,
+      "stars": 9555,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -256866,7 +256865,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 99768,
+      "stars": 99867,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -257160,13 +257159,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-claude-style",
-      "stars": 886,
+      "stars": 890,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-harmonyos-pc",
@@ -257200,7 +257199,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-game-material-master",
-      "stars": 206,
+      "stars": 207,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -257263,7 +257262,7 @@
         "agents",
         "models"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agent-body",
@@ -257607,7 +257606,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-agnes-studio",
-      "stars": 47,
+      "stars": 48,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -257766,7 +257765,7 @@
       "tags": [
         "channels"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-connect-qoder",
@@ -257972,7 +257971,7 @@
       "status": "verified",
       "evidence": "package/dsh-webcode-bridge/package.json#dsh.bundle",
       "npm": "dsh-webcode-bridge",
-      "stars": 24,
+      "stars": 25,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -258089,7 +258088,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@ggboy123/dsh-paper-reader",
-      "stars": 75,
+      "stars": 76,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge",
@@ -258344,7 +258343,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "canvas-workbench/package.json#dsh.bundle",
-      "stars": 26,
+      "stars": 27,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -258842,7 +258841,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-workbuddy-bridge",
-      "stars": 61,
+      "stars": 62,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -259716,7 +259715,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-29"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-officecli",
@@ -260157,7 +260156,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-think-window",
@@ -260396,7 +260395,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-delete-session",
-      "stars": 49,
+      "stars": 50,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -261078,7 +261077,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-sketchup",
@@ -261498,7 +261497,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-tool-manager",
-      "stars": 16,
+      "stars": 17,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -264175,7 +264174,7 @@
         "fun",
         "usage"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opencode-go-plus",
@@ -266433,7 +266432,7 @@
         "terminal",
         "ui"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-literature-search",
@@ -268889,7 +268888,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "scripts/migrate-session/package.json#dsh.bundle",
-      "stars": 34,
+      "stars": 35,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -269348,7 +269347,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-drawai",
-      "stars": 1148,
+      "stars": 1158,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -270960,12 +270959,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@januory/dsh-remote-workspaces",
-      "stars": 1,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-aiops",
@@ -271004,7 +271003,7 @@
         "capabilities",
         "vision"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-awesome-agent-preset",
@@ -271705,7 +271704,7 @@
       "status": "verified",
       "evidence": "cordis.patch.yml",
       "npm": "@kenz1117/dsh-ui-rainbowspeak",
-      "stars": 5,
+      "stars": 6,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -273031,7 +273030,7 @@
         "terminal",
         "memory"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plan-plus",
@@ -274253,7 +274252,7 @@
         "notifications",
         "capabilities"
       ],
-      "pushedAt": "2026-12-01"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ticker-jp",
@@ -274272,7 +274271,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-10-23"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-screen-translator",
@@ -278885,7 +278884,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-wrongbook",
@@ -286863,7 +286862,7 @@
         "vision",
         "agents"
       ],
-      "pushedAt": "2026-09-29"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opensandbox",
@@ -288669,7 +288668,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-browser-cdp",
-      "stars": 84,
+      "stars": 86,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -292395,7 +292394,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "skills/dotcanvas/SKILL.md#frontmatter",
-      "stars": 2742,
+      "stars": 2743,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -297110,7 +297109,7 @@
         "devtools",
         "ui"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-todo-float",
@@ -298331,7 +298330,7 @@
       "verifiedAgainst": "0.1.7-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety"
@@ -302191,7 +302190,7 @@
         "ui",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-voice-alert-loyalchi",
@@ -306834,7 +306833,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-06"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-session-delete-pancheng",
@@ -307514,7 +307513,7 @@
         "memory",
         "usage"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agent-skills-practice",
@@ -311484,7 +311483,7 @@
         "agents",
         "safety"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agent-plugins",
@@ -312808,7 +312807,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-web-service",
-      "stars": 18,
+      "stars": 19,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -314858,7 +314857,7 @@
       "status": "verified",
       "evidence": "cordis.patch.yml",
       "npm": "dsh-tree-task-flow",
-      "stars": 3,
+      "stars": 4,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -316271,7 +316270,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-git-auth-plugin",
@@ -324312,7 +324311,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "docs/guard/SKILL.md#frontmatter",
-      "stars": 1159,
+      "stars": 1160,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -324415,7 +324414,7 @@
         "agents",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "anchorlaw",
@@ -327183,7 +327182,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 995,
+      "stars": 1000,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -327298,7 +327297,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1551,
+      "stars": 1554,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -327469,7 +327468,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "plugins/dsh-android-ui/package.json#dsh.bundle",
-      "stars": 149,
+      "stars": 150,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -328191,7 +328190,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@momasiku/dsh-pilot",
-      "stars": 238,
+      "stars": 239,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -328393,7 +328392,7 @@
         "usage",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-glass-weather",
@@ -329833,7 +329832,7 @@
         "memory",
         "terminal"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-github-flow",
@@ -330544,7 +330543,7 @@
         "usage",
         "models"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-prompt-optimizer-panando",
@@ -331284,7 +331283,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@xrn1997/dsh-session-delete",
-      "stars": 35,
+      "stars": 36,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -334496,7 +334495,7 @@
         "memory",
         "safety"
       ],
-      "pushedAt": "2026-12-03"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-bliss-glass",
@@ -334514,7 +334513,7 @@
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-11-29"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "tavern-stages",
@@ -334570,7 +334569,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-10-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-hirame",
@@ -339326,7 +339325,7 @@
         "terminal",
         "agents"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-office-plugin-ladyya03",
@@ -341449,7 +341448,7 @@
         "memory",
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "Missher-DSH-Output-Renderer",
@@ -341467,7 +341466,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "Missher-DSH-Reasoning-Effort",
@@ -341485,7 +341484,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "Missher-DSH-Session-Bridge",
@@ -341523,7 +341522,7 @@
         "usage",
         "memory"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "Missher-MSE-Learning",
@@ -341541,7 +341540,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cuigengji-plugin",
@@ -343004,7 +343003,7 @@
         "notifications",
         "safety"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tui-compact-carry",
@@ -343534,7 +343533,7 @@
         "ui",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "mochikabu",
@@ -349274,7 +349273,7 @@
       "tags": [
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cost-usage-monitor",
@@ -349537,7 +349536,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plan-mode-plus",
@@ -350438,7 +350437,7 @@
       "tags": [
         "channels"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-locale-fr-blackang",
@@ -350763,13 +350762,13 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "skills/blueprint-figure/SKILL.md#frontmatter",
-      "stars": 83627,
+      "stars": 83643,
       "starsUpdated": "2026-12-19",
       "tags": [
         "devtools",
         "knowledge"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "answer-me-with-html",
@@ -350782,7 +350781,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 7030,
+      "stars": 7036,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -350801,7 +350800,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-ops",
-      "stars": 6449,
+      "stars": 6455,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -350820,7 +350819,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "ds-bot/package.json#dsh.bundle",
-      "stars": 10750,
+      "stars": 10769,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -350839,12 +350838,12 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "skills/matrixmedia-cli-publish/SKILL.md#frontmatter",
-      "stars": 2063,
+      "stars": 2064,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "opskat",
@@ -350894,7 +350893,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 211,
+      "stars": 213,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace",
@@ -351169,7 +351168,7 @@
       "tags": [
         "interop"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-comfyui-web",
@@ -351395,7 +351394,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "eac-design-world",
-      "stars": 2186,
+      "stars": 2190,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -351433,7 +351432,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "cordis.patch.yml",
-      "stars": 7264,
+      "stars": 7276,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models"
@@ -351990,7 +351989,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 113,
+      "stars": 114,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -352462,7 +352461,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-moli",
-      "stars": 7,
+      "stars": 8,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -352674,7 +352673,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@dmh2002/dsh-connect-qoder",
-      "stars": 122,
+      "stars": 123,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models"
@@ -354221,7 +354220,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-rhine-splash",
-      "stars": 32,
+      "stars": 33,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -355274,7 +355273,7 @@
         "knowledge",
         "terminal"
       ],
-      "pushedAt": "2026-11-30"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-squares",
@@ -355726,7 +355725,7 @@
       "status": "verified",
       "evidence": "workbench/package.json#dsh.bundle",
       "npm": "meb-workbench",
-      "stars": 8,
+      "stars": 9,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage"
@@ -356156,7 +356155,7 @@
         "ui",
         "notifications"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tailscale-remote",
@@ -357568,7 +357567,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-windows-mcp",
-      "stars": 3939,
+      "stars": 3953,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -358183,7 +358182,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1176,
+      "stars": 1178,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -359755,7 +359754,7 @@
       "verifiedAgainst": "0.2.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 299,
+      "stars": 300,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models"
@@ -359933,7 +359932,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-11-24"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-find-file",
@@ -363433,13 +363432,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-model",
-      "stars": 46,
+      "stars": 47,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opencode-go-catalog",
@@ -367781,7 +367780,7 @@
         "memory",
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-spreadjs-driver",
@@ -368766,7 +368765,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-desktop-bun",
@@ -369698,7 +369697,7 @@
         "interop",
         "capabilities"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-oss-backup",
@@ -371628,7 +371627,7 @@
         "memory",
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-lit-fetch",
@@ -373754,7 +373753,7 @@
         "ui",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-aqua-input-check",
@@ -375739,7 +375738,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-ppt-master-wrapper",
-      "stars": 17,
+      "stars": 18,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -375821,7 +375820,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mail-secondlg",
@@ -378490,7 +378489,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-mobile-plugin",
-      "stars": 1025,
+      "stars": 1028,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -383391,7 +383390,7 @@
         "channels",
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-useful-tools",
@@ -384495,7 +384494,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-game",
@@ -386984,7 +386983,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-notify-tone",
@@ -387597,7 +387596,7 @@
         "notifications",
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-index-polang23",
@@ -387612,7 +387611,7 @@
       "status": "verified",
       "evidence": "packages/dsh-open-market/package.json#dsh.bundle",
       "npm": "dsh-open-market",
-      "stars": 445,
+      "stars": 446,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace"
@@ -388035,7 +388034,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dafiyu-fold",
@@ -388550,7 +388549,7 @@
         "models",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-delete-jackalal",
@@ -389518,7 +389517,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "packages/dsh-blockbench-agent/package.json#dsh.bundle",
-      "stars": 21,
+      "stars": 22,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -392245,7 +392244,7 @@
         "interop",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-markdown-notes",
@@ -392750,7 +392749,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "integrations/dsh-plugin/package.json#dsh.bundle",
-      "stars": 35927,
+      "stars": 35921,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -392790,7 +392789,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "integrations/dsh/plugins/powercontext/package.json#dsh.bundle",
-      "stars": 2469,
+      "stars": 2483,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -392814,7 +392813,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "RabiRoute",
@@ -392833,7 +392832,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "operator-memory",
@@ -392908,7 +392907,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "app/src/main/assets/android-plugins/chat-perf/package.json#dsh.client",
-      "stars": 631,
+      "stars": 633,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -393176,13 +393175,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-flash-presets",
-      "stars": 358,
+      "stars": 361,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "multivibe",
@@ -393291,7 +393290,7 @@
       "status": "verified",
       "evidence": "host/package.json#dsh.bundle",
       "npm": "dsh-baton-host",
-      "stars": 304,
+      "stars": 305,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -393403,7 +393402,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 863,
+      "stars": 866,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels"
@@ -393463,7 +393462,7 @@
       "status": "verified",
       "evidence": "packages/dsh-plugin/package.json#dsh.bundle",
       "npm": "@mebular/dsh-plugin",
-      "stars": 517,
+      "stars": 520,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -393528,7 +393527,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cli-nicremo",
@@ -393542,7 +393541,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "skills/dsh-orchestration/SKILL.md#frontmatter",
-      "stars": 61,
+      "stars": 62,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -394521,7 +394520,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-fakeip-safe-fetch",
@@ -394682,7 +394681,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "kit/dsh-scrub/package.json#dsh.bundle",
-      "stars": 13,
+      "stars": 14,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui",
@@ -394818,7 +394817,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-design-studio",
-      "stars": 353,
+      "stars": 354,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -394991,7 +394990,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-perm-gate",
-      "stars": 10,
+      "stars": 11,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -395266,7 +395265,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-05"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-stream-focus",
@@ -395394,12 +395393,12 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1034,
+      "stars": 1037,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "CI Diet",
@@ -395648,7 +395647,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 20180,
+      "stars": 20269,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -395691,7 +395690,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-22"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-bili-whale-dashboard",
@@ -396145,7 +396144,7 @@
         "agents",
         "marketplace"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-lingeye",
@@ -396277,7 +396276,7 @@
         "models",
         "devtools"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-reloader-kuroshio",
@@ -396574,7 +396573,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-manim",
@@ -397034,7 +397033,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 3,
+      "stars": 4,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -398147,13 +398146,13 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "npm": "dsh-stm32",
+      "npm": "dsh-firmware",
       "stars": 44,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ascii-whales-jryang19",
@@ -398864,7 +398863,7 @@
         "notifications",
         "agents"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-nu",
@@ -399167,7 +399166,7 @@
       "tags": [
         "models"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-zcode-plan-bridge",
@@ -399187,7 +399186,7 @@
         "vision",
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-kujira-persona",
@@ -399297,7 +399296,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dshmarket-update-helper",
-      "stars": 20,
+      "stars": 21,
       "starsUpdated": "2026-12-19",
       "tags": [
         "marketplace"
@@ -399343,7 +399342,7 @@
         "agents",
         "safety"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cutewhale-h",
@@ -400611,7 +400610,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 11,
+      "stars": 12,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -401658,7 +401657,7 @@
         "interop",
         "vision"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memory-beta",
@@ -404321,7 +404320,7 @@
         "models",
         "safety"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-musescore-skills",
@@ -404335,7 +404334,7 @@
       "verifiedAgainst": "0.2.1-rc.2",
       "status": "verified",
       "evidence": "skills/musescore-score/SKILL.md#frontmatter",
-      "stars": 3,
+      "stars": 5,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -408228,7 +408227,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-context-window-qq24",
@@ -410951,7 +410950,7 @@
         "memory",
         "marketplace"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "high-school-learning-hub",
@@ -414826,7 +414825,7 @@
       "status": "verified",
       "evidence": "packages/dsh-plugin/package.json#dsh.bundle",
       "npm": "@next-ai-drawio/dsh",
-      "stars": 37625,
+      "stars": 37630,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -414845,7 +414844,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "install": "Build, then link: git clone the repo; pnpm install && pnpm build; dsh superagent --from-default-profile web; dsh plugin --profile superagent add link:$PWD. Its own profile; see SETUP.md and docs/006-deployment.md",
-      "stars": 25605,
+      "stars": 25611,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels",
@@ -414866,7 +414865,7 @@
       "status": "verified",
       "evidence": "dsh-plugins/dsh-claude-dashboard/package.json#dsh.bundle",
       "npm": "dsh-claude-dashboard",
-      "stars": 1712,
+      "stars": 1722,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -414886,7 +414885,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "skills/ai-listening/SKILL.md#frontmatter",
-      "stars": 2296,
+      "stars": 2295,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -414905,7 +414904,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "dsh-runtime/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 5399,
+      "stars": 5400,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -414924,7 +414923,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "js/packages/bundle-android/package.json#dsh.bundle",
-      "stars": 1225,
+      "stars": 1227,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety",
@@ -415000,7 +414999,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-prompt-rewriter",
-      "stars": 364,
+      "stars": 365,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -415077,7 +415076,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 537,
+      "stars": 539,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -415210,7 +415209,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-unlag",
-      "stars": 144,
+      "stars": 145,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -415234,7 +415233,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "kimi-plugin-cc",
@@ -415287,7 +415286,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-media-desk",
-      "stars": 1962,
+      "stars": 1964,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -415516,7 +415515,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@xqpsec/dsh-jailbreak",
-      "stars": 593,
+      "stars": 596,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -415555,7 +415554,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-auth-cookie-guard",
-      "stars": 48,
+      "stars": 49,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
@@ -415784,7 +415783,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 25,
+      "stars": 26,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -415954,7 +415953,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 31,
+      "stars": 32,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -416566,7 +416565,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-plugin-shop-accounts",
-      "stars": 48,
+      "stars": 49,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -416683,13 +416682,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-fish-soul",
-      "stars": 75,
+      "stars": 77,
       "starsUpdated": "2026-12-19",
       "tags": [
         "channels",
         "usage"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-occlick",
@@ -417473,7 +417472,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-superworker",
-      "stars": 20,
+      "stars": 21,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -419067,7 +419066,7 @@
         "memory",
         "capabilities"
       ],
-      "pushedAt": "2026-10-27"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-gear-mode",
@@ -420324,7 +420323,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 2,
+      "stars": 3,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -420860,7 +420859,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-metaphysics",
-      "stars": 15,
+      "stars": 16,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -422868,7 +422867,7 @@
       "tags": [
         "channels"
       ],
-      "pushedAt": "2026-10-29"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-brave-search-buffmcbi",
@@ -423434,7 +423433,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-any-audio",
-      "stars": 98,
+      "stars": 99,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -423559,7 +423558,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-05"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mcp-manager-comecara",
@@ -424269,7 +424268,7 @@
         "notifications",
         "memory"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-wakatime",
@@ -424287,7 +424286,7 @@
       "tags": [
         "usage"
       ],
-      "pushedAt": "2026-10-27"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-deepseek-web-image",
@@ -428525,7 +428524,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-peerbar",
@@ -429173,7 +429172,7 @@
       "tags": [
         "usage"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-fleeting-light",
@@ -430036,7 +430035,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-better-quark-drive",
@@ -430807,7 +430806,7 @@
         "memory",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-project-hub",
@@ -431109,7 +431108,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-rss-news-daily",
@@ -431128,7 +431127,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-video-vision-tests4gp",
@@ -431354,7 +431353,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-sidebar-organizer",
-      "stars": 3,
+      "stars": 4,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -432351,7 +432350,7 @@
       "tags": [
         "models"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-message-rewind",
@@ -433491,7 +433490,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 62,
+      "stars": 63,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun"
@@ -434311,7 +434310,7 @@
         "safety",
         "ui"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-extra-paths",
@@ -436468,7 +436467,7 @@
         "ui",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-blend-preview",
@@ -438764,7 +438763,7 @@
         "agents",
         "marketplace"
       ],
-      "pushedAt": "2026-11-06"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-cite-lens",
@@ -439340,7 +439339,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tingdong",
@@ -440748,7 +440747,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-btw-andrewhm",
@@ -441345,7 +441344,7 @@
         "memory",
         "safety"
       ],
-      "pushedAt": "2026-11-03"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "recordforge",
@@ -446210,7 +446209,7 @@
         "usage",
         "marketplace"
       ],
-      "pushedAt": "2026-11-10"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-sidecar-browser",
@@ -447966,7 +447965,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-video-reader",
@@ -449499,7 +449498,7 @@
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-11-27"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opencli-d3427841",
@@ -450183,7 +450182,7 @@
         "usage",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-input-optimize",
@@ -452053,7 +452052,7 @@
         "agents",
         "knowledge"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-backends",
@@ -452243,7 +452242,7 @@
         "memory",
         "knowledge"
       ],
-      "pushedAt": "2026-11-22"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-aoci-bind",
@@ -458663,7 +458662,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-dialogue-mindmap",
@@ -460789,7 +460788,7 @@
         "fun",
         "capabilities"
       ],
-      "pushedAt": "2026-10-30"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-journal-panel",
@@ -466687,7 +466686,7 @@
         "agents",
         "safety"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-scrapling-jayyuen6",
@@ -476436,7 +476435,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "elephant-memory",
@@ -480671,7 +480670,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-vscode-connect",
-      "stars": 13,
+      "stars": 14,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -485600,7 +485599,7 @@
         "channels",
         "vision"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-bilibili-publisher",
@@ -491194,7 +491193,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "lumina-dsh",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -494521,7 +494520,7 @@
         "memory",
         "observability"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-skill-groups-shijiach",
@@ -495891,7 +495890,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-baleen",
-      "stars": 1,
+      "stars": 0,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -510296,7 +510295,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-fix-attachments",
-      "stars": 1,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -511669,7 +511668,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-restart-yeachofl",
@@ -513502,7 +513501,7 @@
         "memory",
         "observability"
       ],
-      "pushedAt": "2026-12-06"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-switcher",
@@ -514289,7 +514288,7 @@
         "ui",
         "capabilities"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-layout",
@@ -516272,7 +516271,7 @@
       "tags": [
         "observability"
       ],
-      "pushedAt": "2026-10-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ui-we2",
@@ -519387,7 +519386,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "skills/animegarden/SKILL.md#frontmatter",
-      "stars": 1439,
+      "stars": 1440,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -519793,7 +519792,7 @@
         "memory",
         "safety"
       ],
-      "pushedAt": "2026-11-09"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-long-memory-baixiaoy",
@@ -519900,7 +519899,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 35,
+      "stars": 36,
       "starsUpdated": "2026-12-19",
       "tags": [
         "vision",
@@ -519945,7 +519944,7 @@
         "memory",
         "observability"
       ],
-      "pushedAt": "2026-11-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-gui-search",
@@ -520058,7 +520057,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-xiaomi-ocr",
@@ -521878,7 +521877,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 6696,
+      "stars": 6695,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -521976,12 +521975,12 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-checkin-all",
-      "stars": 18,
+      "stars": 19,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memex",
@@ -522839,12 +522838,12 @@
       "status": "verified",
       "evidence": "dsh-community-market/cordis.patch.yml",
       "npm": "dsh-community-market",
-      "stars": 37951,
+      "stars": 37970,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-memory-rag",
@@ -524558,7 +524557,7 @@
       "status": "verified",
       "evidence": "apps/dsh-plugin/package.json#dsh.bundle",
       "npm": "@plannotator/dsh",
-      "stars": 17581,
+      "stars": 17584,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -525431,7 +525430,7 @@
         "channels",
         "notifications"
       ],
-      "pushedAt": "2026-11-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-yunxiao-taskboard",
@@ -526398,13 +526397,13 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-world",
-      "stars": 663,
+      "stars": 667,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
         "channels"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-token-stat",
@@ -527291,7 +527290,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-11-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dshenv",
@@ -527959,7 +527958,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "fishkit",
@@ -528467,7 +528466,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-compat-optimize",
@@ -528674,7 +528673,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-union-search",
-      "stars": 33,
+      "stars": 34,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -529345,7 +529344,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "skills/ab-testing/SKILL.md#frontmatter",
-      "stars": 742,
+      "stars": 744,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -533539,7 +533538,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mermaid-jakehemm",
@@ -534037,7 +534036,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-restart-button-jiqiu070",
@@ -535931,7 +535930,7 @@
         "channels",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-wecom-notification",
@@ -537157,7 +537156,7 @@
         "agents",
         "observability"
       ],
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "yihe-packs-dsh",
@@ -538458,7 +538457,7 @@
         "capabilities",
         "memory"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "DSH_Agent_Runtime",
@@ -538790,7 +538789,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mcviseron-plugin",
@@ -538882,7 +538881,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "skills/mem0-cli/SKILL.md#frontmatter",
-      "stars": 70699,
+      "stars": 70721,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -539368,7 +539367,7 @@
       "status": "verified",
       "evidence": "packages/bundle/package.json#dsh.bundle",
       "npm": "dsh-orb",
-      "stars": 368,
+      "stars": 370,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -539724,7 +539723,7 @@
       "status": "verified",
       "evidence": "packages/dsh-cohub/package.json#dsh.bundle",
       "npm": "dsh-cohub",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -541036,7 +541035,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "openclaw",
@@ -541050,7 +541049,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "custodian-skills/add-model-provider/SKILL.md#frontmatter",
-      "stars": 396433,
+      "stars": 396444,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -541090,7 +541089,7 @@
       "status": "verified",
       "evidence": ".dsh/packages/dsh-planning-with-files/package.json#dsh.bundle",
       "npm": "dsh-planning-with-files",
-      "stars": 28672,
+      "stars": 28678,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety"
@@ -542824,12 +542823,12 @@
       "status": "verified",
       "evidence": "dsh-plugin/package.json#dsh.bundle",
       "npm": "scansci-pdf",
-      "stars": 1316,
+      "stars": 1317,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-voice-input-rioproma",
@@ -544411,7 +544410,7 @@
         "memory",
         "observability"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "myterm",
@@ -545957,7 +545956,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ofd-viewer",
@@ -546811,7 +546810,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "skills/ablation-planner/SKILL.md#frontmatter",
-      "stars": 21057,
+      "stars": 21068,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -547921,7 +547920,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "gen-ai-pose-image",
-      "stars": 1114,
+      "stars": 1116,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -548175,7 +548174,7 @@
         "memory",
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-token-spend",
@@ -548194,7 +548193,7 @@
         "usage",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-link-menu",
@@ -551063,7 +551062,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 40760,
+      "stars": 40780,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -551108,7 +551107,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-native",
@@ -551255,7 +551254,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "ui"
@@ -554647,7 +554646,7 @@
       "verifiedAgainst": "0.2.1-rc.5",
       "status": "verified",
       "evidence": "plugins/ego/package.json#dsh.bundle",
-      "stars": 28622,
+      "stars": 28672,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -555418,7 +555417,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-09-11"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-context-saver",
@@ -555437,7 +555436,7 @@
         "memory",
         "agents"
       ],
-      "pushedAt": "2026-11-03"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-log-trim",
@@ -555824,7 +555823,7 @@
       "tags": [
         "models"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-agent-toolbox",
@@ -557343,7 +557342,7 @@
         "capabilities",
         "marketplace"
       ],
-      "pushedAt": "2026-11-06"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-guanggui",
@@ -557475,7 +557474,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-third-kernel",
-      "stars": 2,
+      "stars": 3,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
@@ -561005,7 +561004,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "limix-dsh",
@@ -562464,7 +562463,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-live-compact",
-      "stars": 439,
+      "stars": 440,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -566534,7 +566533,7 @@
         "agents",
         "safety"
       ],
-      "pushedAt": "2026-11-06"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tool-mssql",
@@ -567896,7 +567895,7 @@
       "status": "verified",
       "evidence": "dsh-plugin/package.json#dsh.bundle",
       "npm": "@vinvcn/dsh-mattpocock-skills-zh",
-      "stars": 6742,
+      "stars": 6747,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -572339,7 +572338,7 @@
         "safety",
         "notifications"
       ],
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-root-temp-guard",
@@ -572359,7 +572358,7 @@
         "memory",
         "safety"
       ],
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-codecraft",
@@ -572478,7 +572477,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-11-25"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-acp-config",
@@ -573925,7 +573924,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 32534,
+      "stars": 32546,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -573944,7 +573943,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "skills/doubao-skill-aitoearn/SKILL.md#frontmatter",
-      "stars": 30386,
+      "stars": 30447,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -573964,13 +573963,13 @@
       "status": "verified",
       "evidence": "integrations/dsh/package.json#dsh.bundle",
       "npm": "dsh-esp32agent",
-      "stars": 6270,
+      "stars": 6280,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "huashu-excel",
@@ -574002,7 +574001,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@zseven-w/dsh-game-studio",
-      "stars": 1264,
+      "stars": 1268,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -574212,7 +574211,7 @@
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
       "npm": "@questmeet/questmeet-skill",
-      "stars": 305,
+      "stars": 321,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -574231,7 +574230,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "runtime/rc3/package.json#dsh.profile",
-      "stars": 568,
+      "stars": 575,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -574431,7 +574430,7 @@
         "channels",
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-wechat-bridge-thawline",
@@ -574450,7 +574449,7 @@
         "channels",
         "interop"
       ],
-      "pushedAt": "2026-11-05"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "multi-superagent",
@@ -574812,7 +574811,7 @@
         "models",
         "memory"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agent-interactive-terminal",
@@ -575843,7 +575842,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-07"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-wsl-suite",
@@ -580697,7 +580696,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-opencode-go-panel",
@@ -588683,7 +588682,7 @@
         "memory",
         "interop"
       ],
-      "pushedAt": "2026-11-09"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-journal",
@@ -590193,7 +590192,7 @@
         "memory",
         "knowledge"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-soul-forging",
@@ -591053,7 +591052,7 @@
         "agents",
         "interop"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-no-project-sessions",
@@ -591244,7 +591243,7 @@
         "agents",
         "models"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-harness-cli",
@@ -592880,7 +592879,7 @@
         "ui",
         "knowledge"
       ],
-      "pushedAt": "2026-12-02"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "DSH-Deveco2API",
@@ -599396,7 +599395,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 68,
+      "stars": 70,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents"
@@ -601224,7 +601223,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-diary-peiqinyi",
@@ -601561,7 +601560,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-task-notifier-polunzh",
@@ -606372,7 +606371,7 @@
         "models",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-pause-session",
@@ -606412,7 +606411,7 @@
         "vision",
         "capabilities"
       ],
-      "pushedAt": "2026-11-10"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-compaction-vcc",
@@ -606431,7 +606430,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "soma",
@@ -606668,7 +606667,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-super-kanban",
-      "stars": 193,
+      "stars": 194,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -610316,7 +610315,7 @@
         "knowledge",
         "capabilities"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-bili-saver",
@@ -613035,7 +613034,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-openui-studio",
@@ -613578,7 +613577,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "packages/dsh-runtime/package.json#dsh.bundle",
-      "stars": 112751,
+      "stars": 112792,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -613598,12 +613597,12 @@
       "status": "verified",
       "evidence": "plugins/mole/package.json#dsh.bundle",
       "npm": "dsh-mole",
-      "stars": 78445,
+      "stars": 78467,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-Go-ccch1mne",
@@ -613617,7 +613616,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "app/assets/skills/dsh-go-plugin/template-package.json#dsh.bundle",
-      "stars": 64263,
+      "stars": 64917,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -613636,7 +613635,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": ".codex-plugin/onboarding/SKILL.md#frontmatter",
-      "stars": 20318,
+      "stars": 20342,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -613656,7 +613655,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "integrations/desktop-host/package.json#dsh.bundle",
-      "stars": 7431,
+      "stars": 7435,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -613675,7 +613674,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "apps/mcp/integrations/deepseek-harness/package.json#dsh.bundle",
-      "stars": 14384,
+      "stars": 14413,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal",
@@ -613695,7 +613694,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-plugin-goecs",
-      "stars": 2600,
+      "stars": 2602,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop"
@@ -613714,7 +613713,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "packages/bootstrap/package.json#dsh.bundle",
-      "stars": 1982,
+      "stars": 2000,
       "starsUpdated": "2026-12-19",
       "tags": [
         "safety"
@@ -613772,7 +613771,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "plugins/deepseek-harness/package.json#dsh.bundle",
-      "stars": 952,
+      "stars": 964,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -613829,7 +613828,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 307,
+      "stars": 310,
       "starsUpdated": "2026-12-19",
       "tags": [
         "observability",
@@ -613856,7 +613855,7 @@
         "interop",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-purge-safe",
@@ -613869,7 +613868,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1735,
+      "stars": 1740,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -613965,7 +613964,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "desktop-bridge/package.json#dsh.client",
-      "stars": 126,
+      "stars": 128,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -613984,7 +613983,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "dsh-runtime/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 114,
+      "stars": 115,
       "starsUpdated": "2026-12-19",
       "tags": [
         "terminal"
@@ -614120,7 +614119,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "parallax-dsh",
-      "stars": 139,
+      "stars": 140,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -614235,7 +614234,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-go-purge",
-      "stars": 406,
+      "stars": 411,
       "starsUpdated": "2026-12-19",
       "tags": [
         "agents",
@@ -614483,7 +614482,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "packages/computer/images/parts/dsh/package.json#dependencies.@deepseek-ai/dsh",
-      "stars": 35,
+      "stars": 36,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models",
@@ -614503,7 +614502,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-scnet-connect",
-      "stars": 40,
+      "stars": 41,
       "starsUpdated": "2026-12-19",
       "tags": [
         "models"
@@ -615740,7 +615739,7 @@
       "tags": [
         "channels"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-acp-agents",
@@ -616299,7 +616298,7 @@
         "agents",
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-comfy-suite",
@@ -616467,7 +616466,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-dl-server",
-      "stars": 860,
+      "stars": 865,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -616722,7 +616721,7 @@
       "tags": [
         "devtools"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-wanfeng-studio",
@@ -617632,7 +617631,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-subagent-model-policy",
@@ -618061,7 +618060,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "packages/dsh-video2agent/package.json#dsh.bundle",
-      "stars": 18,
+      "stars": 19,
       "starsUpdated": "2026-12-19",
       "tags": [
         "knowledge"
@@ -619394,7 +619393,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "packages/dsh-collab/package.json#dsh.bundle",
-      "stars": 25,
+      "stars": 26,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -620996,7 +620995,7 @@
         "models",
         "usage"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-writing-mode-push",
@@ -621492,7 +621491,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 2,
+      "stars": 3,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop"
@@ -621787,7 +621786,7 @@
         "usage",
         "models"
       ],
-      "pushedAt": "2026-11-11"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ai-session-rename",
@@ -622266,7 +622265,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-migrate-chosenzh",
@@ -622454,7 +622453,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-11-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-paradise",
@@ -622473,7 +622472,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-11-26"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-course-notes-cplh",
@@ -622507,7 +622506,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-recollection",
-      "stars": 5,
+      "stars": 6,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory"
@@ -623082,7 +623081,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-11-25"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugin-portara",
@@ -623100,7 +623099,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-aixterm",
@@ -623994,7 +623993,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-05"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-mcloud",
@@ -625062,7 +625061,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "agent-shadow-brain",
@@ -625921,13 +625920,13 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 303,
+      "stars": 304,
       "starsUpdated": "2026-12-19",
       "tags": [
         "interop",
         "models"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-platform-balance",
@@ -627434,7 +627433,7 @@
         "memory",
         "models"
       ],
-      "pushedAt": "2026-12-15"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-sandbox-approval-modal",
@@ -628572,7 +628571,7 @@
       "tags": [
         "ui"
       ],
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-synced-tabs",
@@ -629970,7 +629969,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dshrsi",
@@ -631298,7 +631297,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "DetailedInfoGen-AI-Ready",
@@ -631656,7 +631655,7 @@
         "marketplace",
         "observability"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-provider-doctor",
@@ -631676,7 +631675,7 @@
         "models",
         "marketplace"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-version-manager",
@@ -631695,7 +631694,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-truenas",
@@ -631733,7 +631732,7 @@
         "channels",
         "ui"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-suggestion-chips",
@@ -632332,7 +632331,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-pack-and-go",
-      "stars": 1,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -636129,7 +636128,7 @@
       "tags": [
         "marketplace"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tibo-reset-watch",
@@ -637883,7 +637882,7 @@
       ],
       "stars": 0,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-github-trending-aiurrefu",
@@ -638742,7 +638741,7 @@
       "tags": [
         "capabilities"
       ],
-      "stars": 2889,
+      "stars": 2892,
       "starsUpdated": "2026-12-19",
       "pushedAt": "2026-12-14"
     },
@@ -639730,7 +639729,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -639830,7 +639829,7 @@
       ],
       "stars": 0,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-skill-mcp-manager-awoodwha",
@@ -640262,7 +640261,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -641034,7 +641033,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "SKILL.md#frontmatter",
-      "stars": 0,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -641053,7 +641052,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "urgent-execution/SKILL.md#frontmatter",
-      "stars": 2,
+      "stars": 3,
       "starsUpdated": "2026-12-19",
       "tags": [
         "capabilities"
@@ -646948,7 +646947,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-tail",
@@ -650182,7 +650181,7 @@
       ],
       "stars": 0,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-12"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-session-recall-fallwind",
@@ -650295,7 +650294,7 @@
         "fun",
         "agents"
       ],
-      "stars": 586,
+      "stars": 587,
       "starsUpdated": "2026-12-19",
       "pushedAt": "2026-11-23"
     },
@@ -652170,7 +652169,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-merge-conflicts-fudanyrd",
@@ -652986,7 +652985,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugins-genesi59",
@@ -658477,7 +658476,7 @@
       "tags": [
         "memory"
       ],
-      "pushedAt": "2026-11-24"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-relaydeck",
@@ -659538,7 +659537,7 @@
       "tags": [
         "agents"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ecommerce-analysis",
@@ -660809,7 +660808,7 @@
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "stars": 1,
+      "stars": 2,
       "starsUpdated": "2026-12-19",
       "tags": [
         "memory",
@@ -661462,7 +661461,7 @@
         "ui",
         "capabilities"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-grill",
@@ -662132,7 +662131,7 @@
         "agents",
         "interop"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-turn-notify-koolook1",
@@ -669538,7 +669537,7 @@
         "models",
         "capabilities"
       ],
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-ask-selection",
@@ -671261,7 +671260,7 @@
         "knowledge",
         "ui"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "ark-mate",
@@ -674257,7 +674256,7 @@
       ],
       "stars": 183,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-subagent-devin",
@@ -678762,7 +678761,7 @@
         "agents",
         "ui"
       ],
-      "pushedAt": "2026-11-22"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-central-editor",
@@ -678974,7 +678973,7 @@
         "agents",
         "memory"
       ],
-      "stars": 3348,
+      "stars": 3347,
       "starsUpdated": "2026-12-19",
       "pushedAt": "2026-12-19"
     },
@@ -679611,7 +679610,7 @@
       "tags": [
         "capabilities"
       ],
-      "pushedAt": "2026-11-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-done-flash",
@@ -680480,7 +680479,7 @@
       ],
       "stars": 0,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-dual-mode",
@@ -682816,7 +682815,7 @@
       ],
       "stars": 1,
       "starsUpdated": "2026-12-19",
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-restart-resume-soffits",
@@ -684989,7 +684988,7 @@
         "notifications",
         "memory"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-gzh-studio",
@@ -687590,7 +687589,7 @@
         "memory",
         "capabilities"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-composer-shot",
@@ -690759,7 +690758,7 @@
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-pet-extend",
-      "stars": 0,
+      "stars": 1,
       "starsUpdated": "2026-12-19",
       "tags": [
         "fun",
@@ -692888,7 +692887,7 @@
         "safety",
         "channels"
       ],
-      "pushedAt": "2026-12-13"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-chatgpt-history",
@@ -696440,7 +696439,7 @@
       "tags": [
         "observability"
       ],
-      "pushedAt": "2026-12-17"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-task-pulse-yeti11h",
@@ -696498,7 +696497,7 @@
         "agents",
         "observability"
       ],
-      "pushedAt": "2026-12-18"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-plugins-yggizz",
@@ -700194,7 +700193,7 @@
         "agents",
         "capabilities"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-19"
     },
     {
       "name": "dsh-clawd-zjhsxb",
