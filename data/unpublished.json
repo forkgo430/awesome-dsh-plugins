@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-19",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1453,
+  "count": 1454,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -3182,6 +3182,12 @@
       "npm": "dsh-finance",
       "why": "published by dushaobindoudou/dsh-finance",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "JingYu-er/dsh-stm32",
+      "npm": "dsh-firmware",
+      "why": "published by jingyu-er/dsh-firmware",
+      "since": "2026-12-19"
     },
     {
       "repo": "zoahdev/dsh-firstrun",
